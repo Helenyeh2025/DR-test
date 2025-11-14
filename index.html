@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>五子棋游戏</h1>
+
+        <div class="game-info">
+            <div class="player-turn">
+                <span id="current-player">黑方</span> 回合
+            </div>
+            <div class="scores">
+                <div class="score-item">
+                    <span class="player-label black">黑方:</span>
+                    <span id="black-score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="player-label white">白方:</span>
+                    <span id="white-score">0</span>
+                </div>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+        <div class="controls">
+            <button id="restartBtn" class="btn">重新开始</button>
+            <button id="undoBtn" class="btn">悔棋</button>
+        </div>
+
+        <div id="gameModal" class="modal">
+            <div class="modal-content">
+                <h2 id="modalMessage"></h2>
+                <button id="newGameBtn" class="btn">新游戏</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
